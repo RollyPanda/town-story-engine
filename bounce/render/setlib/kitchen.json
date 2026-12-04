@@ -1,0 +1,10 @@
+{
+  "use": "school cafeteria kitchen",
+  "look": "interior",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [-9, -4, 9, 6],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

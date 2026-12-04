@@ -1,0 +1,41 @@
+{
+    "cast": {
+        "leo": "red"
+    },
+    "beats": [
+        {
+            "text": "In this town, Leo jumps.",
+            "set": "baseplate",
+            "place": {
+                "leo": [
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "life": [
+                0,
+                0
+            ],
+            "do": [
+                {
+                    "who": "leo",
+                    "do": "jump",
+                    "dx": 2,
+                    "height": 3.3,
+                    "at": 0
+                }
+            ],
+            "shots": [
+                {
+                    "at": 0,
+                    "on": "leo",
+                    "size": "wide",
+                    "height": "chest",
+                    "az": 15,
+                    "follow": true
+                }
+            ]
+        }
+    ]
+}

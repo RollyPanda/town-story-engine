@@ -1196,6 +1196,26 @@ def apply_shot_hides(cut, t):
             o.hide_render = hide
 
 
+def precompute_cutaway_hides(frames):
+    """Open a wall for the entire shot if the camera needs to cross it."""
+    hides = set()
+    for frame in frames:
+        pos = frame["cam"]["pos"]
+        for i, group in enumerate(CUTAWAYS):
+            distance = sum((pos[j] - group["p"][j]) * group["n"][j] for j in range(3))
+            if distance < group["m"]:
+                hides.add((i, frame.get("cut", 0)))
+    return hides
+
+
+def apply_cutaway_hides(cut, hides):
+    for i, group in enumerate(CUTAWAYS):
+        hide = (i, cut) in hides
+        for ob in group["objs"]:
+            for child in _all_children(ob):
+                child.hide_render = hide
+
+
 def update_cutaways(cam_pos, target=None):
     if target is not None and OCCLUDERS and not SHOT_HIDE and False:
         d = [target[i] - cam_pos[i] for i in range(3)]
@@ -1228,9 +1248,12 @@ def _sign(p, fps):
     rim = box("sign_rim", (0, -0.03, 0), (w + 0.3, 0.2, 1.7 * sz + 0.3), emit_mat("sign_rim", p.get("color", "#facc15"), 1.5),
               bevel=0.4)
     rim.parent = root
-    t = sets_school.text(txt, (0, 0.2, -0.45 * sz), 1.15 * sz, "#ffffff", emit=2.5)
+    t = sets_school.text(txt, (0, 0.2, 0), 1.05 * sz, "#ffffff", extrude=0.012,
+                         emit=1.35, optical_center=True)
     t.parent = root
     root.location = (x, y, z)
+    if p.get("static_panel"):
+        return root
     s0 = p.get("show", 0.0)
     for (tt, sc) in ((max(0.0, s0 - 0.01), 0.001), (s0, 0.2), (s0 + 0.12, 1.2), (s0 + 0.22, 1.0)):
         root.scale = (sc, sc, sc)

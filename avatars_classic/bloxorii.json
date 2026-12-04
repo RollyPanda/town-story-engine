@@ -1,0 +1,9 @@
+{
+  "name": "bloxorii",
+  "role": "Channel mascot with gold cuffs and a teal octopus",
+  "base": "jax",
+  "height": 1.0,
+  "skin": "#F4B87B",
+  "top": {"style": "sweater", "color": "#182A54", "trim": "#F9BD3F", "collar": "ribbed_crew", "cuff_width": 0.20},
+  "bottom": {"style": "jeans", "color": "#303A53", "shoes": "#E6E6DF", "sole": "#FFFFFF"}
+}

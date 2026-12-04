@@ -1,0 +1,2344 @@
+{
+  "cast": {
+    "leo": "red",
+    "jax": "jax",
+    "teacher": "teacher",
+    "mia": "mia",
+    "kyle": "kai"
+  },
+  "beats": [
+    {
+      "text": "In this town, you can borrow anything from tomorrow.",
+      "set": "school_hall",
+      "place": {
+        "leo": [
+          -2,
+          0,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "tomorrow_portal",
+          "pos": [
+            1.3,
+            -0.55,
+            1.25
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "homework_desk",
+          "pos": [
+            -1.8,
+            1.1,
+            1.75
+          ],
+          "name": "desk"
+        },
+        {
+          "prop": "graded_exam",
+          "pos": [
+            1.24,
+            -0.25,
+            1.95
+          ],
+          "name": "exam",
+          "path": [
+            [
+              0,
+              1.24,
+              -0.25,
+              0,
+              1.95
+            ],
+            [
+              0.48,
+              -1.76,
+              1.55,
+              0,
+              2.2
+            ],
+            [
+              0.8,
+              -1.75,
+              1.62,
+              0,
+              2.32
+            ],
+            [
+              2.7,
+              -1.4,
+              1.25,
+              0,
+              1.84
+            ]
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "point",
+          "at": 0,
+          "xy": [
+            1.4,
+            0.6
+          ]
+        },
+        {
+          "who": "leo",
+          "do": "shock",
+          "at": 0.62
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 1.35,
+          "face": "smug"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "prop:exam"
+          ],
+          "size": "medium",
+          "az": 3,
+          "at": 0,
+          "punch": 0.32
+        },
+        {
+          "on": "prop:exam_reveal",
+          "size": "wide",
+          "az": -9,
+          "at": 1.72,
+          "move": "hold"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          0,
+          0.8
+        ],
+        [
+          "ui_click",
+          0.51,
+          0.55
+        ]
+      ],
+      "signs": [],
+      "frames": [
+        {
+          "name": "exam_reveal",
+          "pos": [
+            -1.55,
+            1.46,
+            1.6
+          ],
+          "size": [
+            1.45,
+            0.06,
+            1.8
+          ]
+        }
+      ]
+    },
+    {
+      "text": "I pulled an A-plus out of my portal before I even took the test.",
+      "set": "school_hall",
+      "place": {
+        "leo": [
+          -2,
+          0,
+          0
+        ],
+        "jax": [
+          3.8,
+          -2.5,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "tomorrow_portal",
+          "pos": [
+            1.3,
+            -0.55,
+            1.25
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "homework_desk",
+          "pos": [
+            -1.8,
+            1.1,
+            1.75
+          ],
+          "name": "desk"
+        },
+        {
+          "prop": "graded_exam",
+          "pos": [
+            -1.6,
+            0.85,
+            2.05
+          ],
+          "name": "exam"
+        },
+        {
+          "prop": "pizza_slice",
+          "pos": [
+            3.45,
+            -1.4,
+            2.2
+          ],
+          "name": "pizza",
+          "path": [
+            [
+              0,
+              3.45,
+              -1.4,
+              0,
+              2.2
+            ],
+            [
+              2.4,
+              3.45,
+              -1.4,
+              0,
+              2.2
+            ],
+            [
+              3.2,
+              3.35,
+              -0.7,
+              0,
+              3.05
+            ]
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "smug"
+        },
+        {
+          "who": "leo",
+          "do": "point",
+          "at": 0.8,
+          "xy": [
+            -0.5,
+            4.2
+          ]
+        },
+        {
+          "who": "jax",
+          "do": "eat",
+          "at": 2.5,
+          "item": "pizza_slice",
+          "until": 4.2
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "prop:exam"
+          ],
+          "size": "medium",
+          "az": -14,
+          "at": 0
+        },
+        {
+          "on": "jax",
+          "size": "medium",
+          "az": 12,
+          "at": 2.45
+        }
+      ],
+      "life": [
+        1,
+        1
+      ],
+      "sfx": [
+        [
+          "ding",
+          0.25,
+          0.55
+        ]
+      ],
+      "signs": []
+    },
+    {
+      "text": "By lunch, I had a gold skateboard.",
+      "set": "cafeteria",
+      "place": {
+        "leo": [
+          -1.8,
+          0,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "tomorrow_portal",
+          "pos": [
+            1.3,
+            -0.55,
+            1.25
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "gold_board",
+          "pos": [
+            1.25,
+            0.2,
+            1.7
+          ],
+          "name": "skateboard",
+          "path": [
+            [
+              0,
+              1.25,
+              0.15,
+              25,
+              1.7,
+              45
+            ],
+            [
+              0.8,
+              0.15,
+              0.8,
+              0,
+              0.05,
+              0
+            ],
+            [
+              2.35,
+              -0.3,
+              2.6,
+              16,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "shock",
+          "at": 0.4
+        },
+        {
+          "who": "leo",
+          "do": "point",
+          "at": 1.25,
+          "xy": [
+            -0.3,
+            2.6
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "prop:skateboard"
+          ],
+          "size": "medium",
+          "az": -10,
+          "at": 0,
+          "punch": 0.65
+        }
+      ],
+      "life": [
+        1,
+        1
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          0.3,
+          0.7
+        ]
+      ],
+      "signs": []
+    },
+    {
+      "text": "By gym, my arms were so big I ripped my shirt putting it on.",
+      "set": "school_gym",
+      "place": {
+        "leo": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "tomorrow_portal",
+          "pos": [
+            -2.8,
+            -0.8,
+            0.7
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "weights",
+          "pos": [
+            2.8,
+            -0.6,
+            0
+          ]
+        },
+        {
+          "prop": "shirt_scrap",
+          "pos": [
+            -1.3,
+            0.32,
+            2.8
+          ],
+          "show": 2.54,
+          "path": [
+            [
+              2.54,
+              -1.3,
+              0.32,
+              0,
+              2.8,
+              0,
+              0.8
+            ],
+            [
+              2.71,
+              -2.015,
+              0.52,
+              -43,
+              3.4,
+              64,
+              0.8
+            ],
+            [
+              3.3,
+              -2.535,
+              0.82,
+              -105,
+              0.04,
+              126,
+              0.72
+            ]
+          ]
+        },
+        {
+          "prop": "shirt_scrap",
+          "pos": [
+            -1.46,
+            0.32,
+            2.8
+          ],
+          "show": 2.59,
+          "path": [
+            [
+              2.59,
+              -1.46,
+              0.32,
+              0,
+              2.8,
+              0,
+              0.8
+            ],
+            [
+              2.76,
+              -2.263,
+              0.64,
+              -43,
+              3.5,
+              64,
+              0.8
+            ],
+            [
+              3.3499999999999996,
+              -2.847,
+              0.82,
+              -105,
+              0.04,
+              126,
+              0.72
+            ]
+          ]
+        },
+        {
+          "prop": "shirt_scrap",
+          "pos": [
+            -1.62,
+            0.32,
+            2.8
+          ],
+          "show": 2.64,
+          "path": [
+            [
+              2.64,
+              -1.62,
+              0.32,
+              0,
+              2.8,
+              0,
+              0.8
+            ],
+            [
+              2.81,
+              -2.511,
+              0.76,
+              -43,
+              3.6,
+              64,
+              0.8
+            ],
+            [
+              3.4,
+              -3.1590000000000003,
+              0.82,
+              -105,
+              0.04,
+              126,
+              0.72
+            ]
+          ]
+        },
+        {
+          "prop": "shirt_scrap",
+          "pos": [
+            1.3,
+            0.32,
+            2.8
+          ],
+          "show": 2.54,
+          "path": [
+            [
+              2.54,
+              1.3,
+              0.32,
+              0,
+              2.8,
+              0,
+              0.8
+            ],
+            [
+              2.71,
+              2.015,
+              0.52,
+              43,
+              3.4,
+              64,
+              0.8
+            ],
+            [
+              3.3,
+              2.535,
+              0.82,
+              105,
+              0.04,
+              126,
+              0.72
+            ]
+          ]
+        },
+        {
+          "prop": "shirt_scrap",
+          "pos": [
+            1.46,
+            0.32,
+            2.8
+          ],
+          "show": 2.59,
+          "path": [
+            [
+              2.59,
+              1.46,
+              0.32,
+              0,
+              2.8,
+              0,
+              0.8
+            ],
+            [
+              2.76,
+              2.263,
+              0.64,
+              43,
+              3.5,
+              64,
+              0.8
+            ],
+            [
+              3.3499999999999996,
+              2.847,
+              0.82,
+              105,
+              0.04,
+              126,
+              0.72
+            ]
+          ]
+        },
+        {
+          "prop": "shirt_scrap",
+          "pos": [
+            1.62,
+            0.32,
+            2.8
+          ],
+          "show": 2.64,
+          "path": [
+            [
+              2.64,
+              1.62,
+              0.32,
+              0,
+              2.8,
+              0,
+              0.8
+            ],
+            [
+              2.81,
+              2.511,
+              0.76,
+              43,
+              3.6,
+              64,
+              0.8
+            ],
+            [
+              3.4,
+              3.1590000000000003,
+              0.82,
+              105,
+              0.04,
+              126,
+              0.72
+            ]
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0.15,
+          "face": "smug"
+        },
+        {
+          "who": "leo",
+          "do": "shock",
+          "at": 2.55
+        },
+        {
+          "who": "leo",
+          "do": "look",
+          "at": 3.3,
+          "nod": 25
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "az": -21,
+          "at": 0
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "az": 15,
+          "at": 2.2,
+          "punch": 2.65
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "sfx": [
+        [
+          "rise",
+          0.12,
+          0.6
+        ],
+        [
+          "cloth",
+          2.56,
+          0.9
+        ],
+        [
+          "pop",
+          2.6,
+          0.63
+        ]
+      ],
+      "signs": []
+    },
+    {
+      "text": "I even borrowed tomorrow\u2019s luck to jump the school steps.",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -8.6,
+          0,
+          -87
+        ]
+      },
+      "props": [
+        {
+          "prop": "skate_stairs",
+          "pos": [
+            0,
+            0,
+            0.16
+          ],
+          "yaw": 0,
+          "name": "stairs"
+        },
+        {
+          "prop": "gold_board",
+          "pos": [
+            -8.6,
+            0,
+            3.06
+          ],
+          "name": "skateboard",
+          "path": [
+            [
+              0,
+              -8.6,
+              0,
+              90,
+              3.06,
+              0
+            ],
+            [
+              1.26,
+              -4.0,
+              0,
+              90,
+              3.06,
+              0
+            ],
+            [
+              1.5,
+              -3.03,
+              0,
+              90,
+              3.12,
+              -6
+            ],
+            [
+              1.78,
+              -1.62,
+              0,
+              90,
+              3.91,
+              105
+            ],
+            [
+              2.05,
+              0.15,
+              0,
+              90,
+              3.64,
+              246
+            ],
+            [
+              2.4,
+              2.05,
+              0,
+              90,
+              2.06,
+              337
+            ],
+            [
+              2.72,
+              4.42,
+              0,
+              90,
+              0.16,
+              360
+            ],
+            [
+              3.55,
+              7.05,
+              0,
+              90,
+              0.16,
+              360
+            ]
+          ],
+          "yaw": 90
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "smug"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "wide",
+          "at": 0,
+          "az": -30,
+          "world_az": true
+        },
+        {
+          "on": "leo",
+          "size": "wide",
+          "at": 1.55,
+          "az": -25,
+          "world_az": true
+        }
+      ],
+      "life": [
+        1,
+        1
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          1.18,
+          0.55
+        ],
+        [
+          "hit_soft",
+          1.5,
+          0.5
+        ],
+        [
+          "ding",
+          2.72,
+          0.64
+        ]
+      ],
+      "signs": [],
+      "not_shown": {
+        "jump": "The authored skateboard jump is animated through matched root and board height keys in story.py."
+      }
+    },
+    {
+      "text": "Everybody borrowed again the next day. I did it for thirty days straight.",
+      "set": "school_hall",
+      "place": {
+        "leo": [
+          -3,
+          0,
+          0
+        ],
+        "jax": [
+          3,
+          0,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "tomorrow_portal",
+          "pos": [
+            -0.8,
+            -0.6,
+            1.05
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "tomorrow_portal",
+          "pos": [
+            5.5,
+            -0.75,
+            1.05
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "pizza_box",
+          "pos": [
+            4.3,
+            1.7,
+            1.75
+          ],
+          "name": "pizza"
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "point",
+          "at": 0.35,
+          "xy": [
+            -0.8,
+            1
+          ]
+        },
+        {
+          "who": "jax",
+          "do": "wave",
+          "at": 0.12
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 2.9,
+          "face": "smug"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "jax"
+          ],
+          "size": "wide",
+          "az": 0,
+          "at": 0
+        },
+        {
+          "on": "leo",
+          "size": "medium",
+          "az": -8,
+          "at": 2.45
+        }
+      ],
+      "life": [
+        2,
+        1
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          0.3,
+          0.7
+        ],
+        [
+          "sparkle",
+          2.75,
+          0.7
+        ]
+      ],
+      "signs": [
+        {
+          "text": "DAY 2",
+          "pos": [
+            0,
+            1.0,
+            5.8
+          ],
+          "show": 0.1,
+          "hide": 1.55
+        },
+        {
+          "text": "DAY 30",
+          "pos": [
+            -2.45,
+            0.12,
+            6.6
+          ],
+          "show": 2.55,
+          "hide": 4.3,
+          "size": 0.68
+        }
+      ]
+    },
+    {
+      "text": "I asked him when the bill was due.",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -2.4,
+          0,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "tomorrow_portal",
+          "pos": [
+            2.1,
+            -1.25,
+            1.0
+          ],
+          "name": "portal",
+          "hide": 0.22
+        },
+        {
+          "prop": "debt_portal",
+          "pos": [
+            2.1,
+            -1.25,
+            1.0
+          ],
+          "name": "portal",
+          "show": 0.22
+        },
+        {
+          "prop": "reaper",
+          "pos": [
+            1.9,
+            -1,
+            0
+          ],
+          "name": "reaper",
+          "show": 0.42,
+          "path": [
+            [
+              0.42,
+              1.9,
+              -1,
+              0,
+              -0.45
+            ],
+            [
+              1.28,
+              1.35,
+              0.3,
+              0,
+              0.15
+            ]
+          ]
+        },
+        {
+          "prop": "time_bill",
+          "pos": [
+            1.4,
+            1.06,
+            0.25
+          ],
+          "name": "bill",
+          "show": 1.03,
+          "path": [
+            [
+              1.03,
+              1.4,
+              1.06,
+              0,
+              1.6,
+              0,
+              0.38
+            ],
+            [
+              1.87,
+              0.05,
+              2.65,
+              0,
+              0.03,
+              26,
+              1.05
+            ]
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "shock",
+          "at": 0.45
+        },
+        {
+          "who": "leo",
+          "do": "point",
+          "at": 1.56,
+          "xy": [
+            1.2,
+            2.4
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "prop:reaper"
+          ],
+          "size": "wide",
+          "az": 3,
+          "at": 0,
+          "punch": 0.35
+        },
+        {
+          "on": [
+            "prop:reaper",
+            "prop:bill"
+          ],
+          "size": "wide",
+          "az": 3,
+          "at": 1.48,
+          "move": "hold"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "sfx": [
+        [
+          "tick",
+          0.04,
+          0.6
+        ],
+        [
+          "thud",
+          0.25,
+          0.8
+        ],
+        [
+          "cloth",
+          1.05,
+          0.7
+        ]
+      ],
+      "signs": [
+        {
+          "text": "12:00 AM",
+          "pos": [
+            0,
+            2.2,
+            6.8
+          ],
+          "show": 0,
+          "hide": 0.9,
+          "color": "#ffd5df",
+          "sfx": "tick"
+        }
+      ],
+      "look": "night"
+    },
+    {
+      "text": "Yesterday.",
+      "set": "school_front",
+      "place": {},
+      "props": [
+        {
+          "prop": "debt_portal",
+          "pos": [
+            0,
+            -0.8,
+            1.8
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "reaper",
+          "pos": [
+            0,
+            0.1,
+            0.2
+          ],
+          "name": "reaper"
+        },
+        {
+          "prop": "time_bill",
+          "pos": [
+            1.28,
+            0.85,
+            0.35
+          ],
+          "name": "bill"
+        }
+      ],
+      "do": [],
+      "shots": [
+        {
+          "on": [
+            "prop:reaper",
+            "prop:bill"
+          ],
+          "size": "medium",
+          "az": -4,
+          "at": 0,
+          "punch": 0.25
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "sfx": [
+        [
+          "pop",
+          0.65,
+          0.6
+        ]
+      ],
+      "signs": [],
+      "look": "night"
+    },
+    {
+      "text": "Across the street,",
+      "set": "school_front",
+      "look": "night",
+      "life": [
+        0,
+        0
+      ],
+      "props": [
+        {
+          "prop": "debt_portal",
+          "pos": [
+            0,
+            -0.1,
+            0.4
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "debt_portal",
+          "pos": [
+            -4.1,
+            -1.8,
+            0.3
+          ],
+          "name": "portal",
+          "scale": 0.8
+        },
+        {
+          "prop": "debt_portal",
+          "pos": [
+            4.9,
+            -1.65,
+            0.3
+          ],
+          "name": "portal",
+          "scale": 0.8
+        }
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.3,
+          0
+        ],
+        "mia": [
+          -3.5,
+          -1,
+          0
+        ],
+        "kyle": [
+          3.7,
+          -0.6,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "shock",
+          "at": 0.15
+        },
+        {
+          "who": "kyle",
+          "do": "shock",
+          "at": 0.15
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "mia",
+            "jax",
+            "kyle"
+          ],
+          "size": "wide",
+          "height": "chest",
+          "az": 0
+        }
+      ]
+    },
+    {
+      "text": "the pizza kid was kneading dough so fast the kitchen filled with flour.",
+      "set": "kitchen",
+      "place": {
+        "jax": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "debt_portal",
+          "pos": [
+            2.2,
+            -0.75,
+            1.2
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "pizza_box",
+          "pos": [
+            -2.2,
+            0.8,
+            1.76
+          ],
+          "name": "pizza"
+        },
+        {
+          "prop": "dough",
+          "pos": [
+            0,
+            1.35,
+            1.85
+          ],
+          "name": "dough"
+        },
+        {
+          "prop": "homework_desk",
+          "pos": [
+            0,
+            1.25,
+            1.68
+          ],
+          "name": "counter"
+        },
+        {
+          "prop": "debt_strings",
+          "pos": [
+            0,
+            0.2,
+            0
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "at": 0,
+          "face": "terror"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "jax",
+            "prop:dough"
+          ],
+          "size": "medium",
+          "az": 13,
+          "at": 0
+        },
+        {
+          "on": "jax",
+          "size": "close",
+          "az": -11,
+          "at": 2.25
+        },
+        {
+          "on": "jax",
+          "size": "close",
+          "az": 5,
+          "at": 4.9
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "sfx": [
+        [
+          "cloth",
+          0.65,
+          0.45
+        ],
+        [
+          "cloth",
+          1.06,
+          0.45
+        ],
+        [
+          "cloth",
+          1.49,
+          0.5
+        ],
+        [
+          "poof",
+          3.6,
+          0.68
+        ]
+      ],
+      "signs": [],
+      "not_shown": {},
+      "look": "hall_night"
+    },
+    {
+      "text": "Me? I did thirty days of homework in ten seconds.",
+      "set": "school_hall",
+      "place": {
+        "leo": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "debt_portal",
+          "pos": [
+            -2.8,
+            -0.95,
+            0.8
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "homework_desk",
+          "pos": [
+            0,
+            1.2,
+            1.76
+          ],
+          "name": "desk"
+        },
+        {
+          "prop": "homework",
+          "pos": [
+            0.12,
+            1.2,
+            1.96
+          ],
+          "name": "homework"
+        },
+        {
+          "prop": "homework",
+          "pos": [
+            0.5,
+            1.55,
+            2.04
+          ]
+        },
+        {
+          "prop": "graded_exam",
+          "pos": [
+            -1.0,
+            0.65,
+            1.92
+          ],
+          "hide": 0.12,
+          "name": "exam"
+        },
+        {
+          "prop": "debt_strings",
+          "pos": [
+            0,
+            0.25,
+            0
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "terror"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "prop:homework"
+          ],
+          "size": "medium",
+          "az": 17,
+          "at": 0
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "az": -15,
+          "at": 2.02
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          0,
+          0.6
+        ],
+        [
+          "tick",
+          1.1,
+          0.5
+        ],
+        [
+          "tick",
+          1.4,
+          0.5
+        ],
+        [
+          "tick",
+          1.72,
+          0.5
+        ],
+        [
+          "hit_soft",
+          2.3,
+          0.6
+        ]
+      ],
+      "signs": [],
+      "look": "hall_night"
+    },
+    {
+      "text": "Then thirty workouts.",
+      "set": "school_gym",
+      "place": {
+        "leo": [
+          0,
+          0,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "debt_portal",
+          "pos": [
+            2.9,
+            -0.8,
+            1
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "debt_strings",
+          "pos": [
+            0,
+            0.3,
+            0
+          ]
+        },
+        {
+          "prop": "weights",
+          "pos": [
+            0,
+            1.05,
+            0
+          ],
+          "name": "weights",
+          "path": [
+            [
+              0.0,
+              0,
+              1.05,
+              0,
+              0.4
+            ],
+            [
+              0.13,
+              0,
+              1.05,
+              0,
+              3.12
+            ],
+            [
+              0.26,
+              0,
+              1.05,
+              0,
+              0.4
+            ],
+            [
+              0.39,
+              0,
+              1.05,
+              0,
+              3.12
+            ],
+            [
+              0.52,
+              0,
+              1.05,
+              0,
+              0.4
+            ],
+            [
+              0.65,
+              0,
+              1.05,
+              0,
+              3.12
+            ],
+            [
+              0.78,
+              0,
+              1.05,
+              0,
+              0.4
+            ],
+            [
+              0.91,
+              0,
+              1.05,
+              0,
+              3.12
+            ],
+            [
+              1.04,
+              0,
+              1.05,
+              0,
+              0.4
+            ],
+            [
+              1.17,
+              0,
+              1.05,
+              0,
+              3.12
+            ],
+            [
+              1.3,
+              0,
+              1.05,
+              0,
+              0.4
+            ],
+            [
+              1.4300000000000002,
+              0,
+              1.05,
+              0,
+              3.12
+            ],
+            [
+              1.56,
+              0,
+              1.05,
+              0,
+              0.4
+            ],
+            [
+              1.69,
+              0,
+              1.05,
+              0,
+              3.12
+            ],
+            [
+              1.82,
+              0,
+              1.05,
+              0,
+              0.4
+            ]
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "pain"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "prop:weights"
+          ],
+          "size": "medium",
+          "az": -10,
+          "at": 0
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "sfx": [
+        [
+          "metal_hit",
+          0.28,
+          0.66
+        ],
+        [
+          "metal_hit",
+          0.76,
+          0.7
+        ],
+        [
+          "metal_hit",
+          1.21,
+          0.7
+        ],
+        [
+          "thud",
+          1.63,
+          0.73
+        ]
+      ],
+      "signs": [],
+      "look": "night"
+    },
+    {
+      "text": "Then the Reaper rolled out my board.",
+      "set": "school_front",
+      "place": {},
+      "props": [
+        {
+          "prop": "reaper",
+          "pos": [
+            0.55,
+            -2.0,
+            0.15
+          ],
+          "name": "reaper"
+        },
+        {
+          "prop": "debt_portal",
+          "pos": [
+            0.55,
+            -2.5,
+            1.5
+          ],
+          "name": "portal"
+        },
+        {
+          "prop": "gold_board",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "name": "board",
+          "path": [
+            [
+              0,
+              0,
+              -2.0,
+              0,
+              0
+            ],
+            [
+              1.95,
+              0,
+              4.15,
+              0,
+              0
+            ],
+            [
+              2.48,
+              0,
+              4.52,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "do": [],
+      "shots": [
+        {
+          "on": "prop:reaper",
+          "size": "medium",
+          "az": -8,
+          "at": 0
+        },
+        {
+          "on": "prop:board",
+          "size": "medium",
+          "az": 6,
+          "at": 1.4,
+          "height": "ground"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "sfx": [
+        [
+          "tick",
+          1.25,
+          0.32
+        ],
+        [
+          "whoosh",
+          1.65,
+          0.45
+        ]
+      ],
+      "signs": [],
+      "look": "night"
+    },
+    {
+      "text": "Same jump. Same step. This time, I had to do it with my own luck.",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -8.6,
+          0,
+          -87
+        ]
+      },
+      "props": [
+        {
+          "prop": "skate_stairs",
+          "pos": [
+            0,
+            0,
+            0.16
+          ],
+          "yaw": 0,
+          "name": "stairs"
+        },
+        {
+          "prop": "gold_board",
+          "pos": [
+            -8.6,
+            0,
+            3.06
+          ],
+          "name": "skateboard",
+          "hide": 2.66,
+          "path": [
+            [
+              0,
+              -8.6,
+              0,
+              90,
+              3.06,
+              0
+            ],
+            [
+              1.26,
+              -4.0,
+              0,
+              90,
+              3.06,
+              0
+            ],
+            [
+              1.5,
+              -3.03,
+              0,
+              90,
+              3.12,
+              -6
+            ],
+            [
+              1.82,
+              -1.55,
+              0,
+              90,
+              3.96,
+              22
+            ],
+            [
+              2.11,
+              0.2,
+              0,
+              90,
+              3.37,
+              32
+            ],
+            [
+              2.45,
+              2.05,
+              0,
+              90,
+              1.74,
+              41
+            ],
+            [
+              2.66,
+              3.64,
+              0,
+              90,
+              0.19,
+              57
+            ]
+          ],
+          "yaw": 90
+        },
+        {
+          "prop": "broken_board",
+          "pos": [
+            3.64,
+            0,
+            0.25
+          ],
+          "name": "board half",
+          "show": 2.66,
+          "path": [
+            [
+              2.66,
+              3.64,
+              0,
+              57,
+              0.25,
+              26
+            ],
+            [
+              3.27,
+              6.1,
+              -0.7,
+              57,
+              0.18,
+              14
+            ]
+          ]
+        },
+        {
+          "prop": "broken_board",
+          "pos": [
+            3.64,
+            0,
+            0.25
+          ],
+          "name": "board half",
+          "show": 2.66,
+          "path": [
+            [
+              2.66,
+              3.64,
+              0,
+              235,
+              0.25,
+              26
+            ],
+            [
+              3.27,
+              6.4,
+              1.95,
+              235,
+              0.18,
+              14
+            ]
+          ]
+        },
+        {
+          "prop": "town_hedge",
+          "pos": [
+            7.5,
+            -0.85,
+            0.1
+          ],
+          "name": "hedge"
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "worried"
+        },
+        {
+          "who": "leo",
+          "do": "fall",
+          "at": 3.1,
+          "face": "terror"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "wide",
+          "at": 0,
+          "az": -30,
+          "world_az": true
+        },
+        {
+          "on": "leo",
+          "size": "wide",
+          "at": 1.55,
+          "az": -25,
+          "world_az": true
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "sfx": [
+        [
+          "hit_soft",
+          2.64,
+          0.72
+        ],
+        [
+          "wood_knock",
+          2.66,
+          0.82
+        ],
+        [
+          "thud",
+          3.19,
+          0.77
+        ]
+      ],
+      "signs": [],
+      "look": "night",
+      "not_shown": {
+        "jump": "The authored skateboard jump is animated through matched root and board height keys in story.py."
+      }
+    },
+    {
+      "text": "The next morning, my teacher handed me the test again.",
+      "set": "school_hall",
+      "place": {
+        "leo": [
+          -2,
+          0,
+          0
+        ],
+        "teacher": [
+          2.3,
+          -1,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "homework_desk",
+          "pos": [
+            -1.8,
+            1.1,
+            1.75
+          ],
+          "name": "desk"
+        },
+        {
+          "prop": "blank_exam",
+          "pos": [
+            1.4,
+            0.0,
+            1.85
+          ],
+          "name": "exam",
+          "path": [
+            [
+              0,
+              1.4,
+              0,
+              0,
+              1.85
+            ],
+            [
+              1.55,
+              1.4,
+              0,
+              0,
+              1.85
+            ],
+            [
+              2.55,
+              -1.48,
+              1.36,
+              0,
+              1.88,
+              64
+            ]
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "teacher",
+          "do": "point",
+          "at": 1.4,
+          "xy": [
+            -2.1,
+            1.0
+          ]
+        },
+        {
+          "who": "leo",
+          "do": "look",
+          "at": 1.95,
+          "nod": 21
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "teacher"
+          ],
+          "size": "medium",
+          "az": -8,
+          "at": 0
+        },
+        {
+          "on": [
+            "leo",
+            "prop:exam"
+          ],
+          "size": "medium",
+          "az": 10,
+          "at": 2.5
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "sfx": [
+        [
+          "cloth",
+          2.38,
+          0.55
+        ]
+      ],
+      "signs": [],
+      "not_shown": {
+        "handed": "The teacher reaches out while the animated exam moves to the student\u2019s desk; this shot uses a matched prop path."
+      }
+    },
+    {
+      "text": "I knew every answer. Turns out studying works.",
+      "set": "school_hall",
+      "place": {
+        "leo": [
+          -2,
+          0,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "homework_desk",
+          "pos": [
+            -1.8,
+            1.1,
+            1.75
+          ],
+          "name": "desk"
+        },
+        {
+          "prop": "blank_exam",
+          "pos": [
+            -1.6,
+            1.28,
+            1.84
+          ],
+          "name": "exam",
+          "path": [
+            [
+              0,
+              -1.6,
+              1.28,
+              0,
+              1.84,
+              78
+            ]
+          ]
+        },
+        {
+          "prop": "tomorrow_portal",
+          "pos": [
+            0.9,
+            0.12,
+            1.15
+          ],
+          "name": "portal",
+          "show": 1.42,
+          "hide": 2.47,
+          "path": [
+            [
+              1.42,
+              1.18,
+              0.12,
+              0,
+              1.15,
+              0,
+              0.35
+            ],
+            [
+              1.86,
+              1.18,
+              0.12,
+              0,
+              1.15,
+              0,
+              0.9
+            ],
+            [
+              2.44,
+              1.18,
+              0.12,
+              0,
+              1.15,
+              0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "prop": "graded_exam",
+          "pos": [
+            0.98,
+            0.25,
+            1.9
+          ],
+          "name": "borrowed exam",
+          "show": 1.63,
+          "hide": 2.43
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "happy"
+        },
+        {
+          "who": "leo",
+          "do": "look",
+          "at": 0.2,
+          "nod": 24
+        },
+        {
+          "who": "leo",
+          "do": "point",
+          "at": 2.0,
+          "xy": [
+            1,
+            0.7
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "az": 7,
+          "at": 0
+        },
+        {
+          "on": [
+            "leo",
+            "prop:portal"
+          ],
+          "size": "medium",
+          "az": -8,
+          "at": 1.38,
+          "punch": 2.3
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          1.42,
+          0.46
+        ],
+        [
+          "pop",
+          2.42,
+          0.58
+        ]
+      ],
+      "signs": []
+    },
+    {
+      "text": "Even at ten times speed.",
+      "set": "school_hall",
+      "place": {
+        "leo": [
+          -2,
+          0,
+          0
+        ]
+      },
+      "props": [
+        {
+          "prop": "homework_desk",
+          "pos": [
+            -1.8,
+            1.1,
+            1.75
+          ],
+          "name": "desk"
+        },
+        {
+          "prop": "blank_exam",
+          "pos": [
+            -1.65,
+            1.29,
+            1.84
+          ],
+          "name": "exam",
+          "path": [
+            [
+              0,
+              -1.65,
+              1.29,
+              0,
+              1.84,
+              78
+            ]
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "smug"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "close",
+          "az": -14,
+          "at": 0
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "sfx": [
+        [
+          "cloth",
+          0.25,
+          0.48
+        ]
+      ],
+      "signs": []
+    }
+  ]
+}

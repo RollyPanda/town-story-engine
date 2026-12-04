@@ -11,6 +11,12 @@ music, Blender and all the tools are free.
 
 ---
 
+## Run in Chrome with Codex
+
+Use the [browser workflow](docs/browser-workflow.md) for cloud setup, a first rendered clip, and MP4 export.
+
+The [production archive](examples/productions/) brings together the earlier short films, the Bloxorii cast asset, and the script and shot plan for *The Last Upgrade*.
+
 ## Start here (about 15 minutes, no coding)
 
 New to all of this? **[TUTORIAL.md](TUTORIAL.md)** walks through every click, with what you'll see at each step.

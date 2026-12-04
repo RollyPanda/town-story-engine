@@ -62,6 +62,12 @@ def _top(part, x, y, z, nz, ny, S):
                 out[front & (np.abs(x) < 0.09 + 0.05 * (0.9 - y)) & (y > -0.25) & (y < 0.78)] = tie
         out[rim] = trim
         out[neck] = skin
+        if t.get("collar") == "ribbed_crew":
+            # Raised crew neck. The slim opening follows the top of the torso.
+            band = front & (np.abs(x) < .57) & (y > .72 + .12 * np.clip(np.abs(x) / .56, 0, 1) ** 2)
+            out[neck | rim] = base
+            ribs = .89 + .17 * np.abs(np.sin(x[band] * 66))
+            out[band] = shade(base, .10) * ribs[:, None]
         if style == "hoodie":
             pocket = front & (np.abs(x) < 0.55) & (y < -0.25) & (y > -0.72)
             edge = pocket & ((np.abs(np.abs(x) - 0.55) < 0.03) | (np.abs(y + 0.25) < 0.03))
@@ -87,7 +93,7 @@ def _top(part, x, y, z, nz, ny, S):
         if style == "stripes":
             band = (np.floor((y + 1) / 0.25) % 2) == 0
             out[band] = trim
-        cuff = (y <= cut + 0.10) & (y > cut)
+        cuff = (y <= cut + t.get("cuff_width", .10)) & (y > cut)
         out[cuff] = trim if style != "stripes" else shade(base, -0.2)
         if style == "santa":
             out[(y <= cut + 0.22) & (y > cut)] = np.array([0.97, 0.97, 0.97])     # fur cuffs
@@ -122,14 +128,19 @@ def _bottom(part, x, y, z, nz, ny, S):
     return out
 
 
-def paint_atlas(S, scale=2):
+def paint_atlas(S, scale=2, *, meshes=None):
+    """Paint the atlas from a Roblox install or a compatible, already built R6 rig."""
     W, H = ATLAS_W * scale, ATLAS_H * scale
     img = np.zeros((H, W, 3))
     filled = np.zeros((H, W), dtype=bool)
-    mesh_dir = os.path.join(roblox_content_dir(), "avatar", "meshes")
+    mesh_dir = os.path.join(roblox_content_dir(), "avatar", "meshes") if meshes is None else None
     rnd = np.random.RandomState(7)
     for part, fname in PARTS.items():
-        m = parse_mesh(open(os.path.join(mesh_dir, fname + ".mesh"), "rb").read())
+        if meshes is None:
+            with open(os.path.join(mesh_dir, fname + ".mesh"), "rb") as mesh_file:
+                m = parse_mesh(mesh_file.read())
+        else:
+            m = meshes[part]
         V, N, T = np.array(m["verts"]), np.array(m["normals"]), np.array(m["uvs"])
         P = T * np.array([W, H])
         fn = _top if part in ("torso", "left_arm", "right_arm") else _bottom

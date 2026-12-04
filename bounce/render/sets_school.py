@@ -68,7 +68,7 @@ def checker_mat(name, c1, c2, tile, rough=0.22):
 
 
 def text(body, loc, size, color, rot=(math.radians(90), 0, math.radians(180)), extrude=0.06, emit=0.0, align="CENTER",
-         font_bold=True):
+         font_bold=True, optical_center=False):
     cu = bpy.data.curves.new("txt", "FONT")
     cu.body = body
     cu.size = size
@@ -87,6 +87,13 @@ def text(body, loc, size, color, rot=(math.radians(90), 0, math.radians(180)), e
     ob.location = loc
     ob.rotation_euler = rot
     ob.data.materials.append(emit_mat("txt", color, emit) if emit else mat("txt", color, 0.5))
+    if optical_center:
+        from mathutils import Vector
+
+        bpy.context.view_layer.update()
+        center = sum((Vector(corner) for corner in ob.bound_box), Vector((0, 0, 0))) / 8
+        center.z = 0
+        ob.location -= ob.rotation_euler.to_matrix() @ center
     return ob
 
 
@@ -587,7 +594,10 @@ def school_front(rng, lk):
     G.box((0, -31.0, 0.08), (12.0, 10.0, 0.16), concrete)                     # walk to the doors
     G.build()
     # school building: two storeys of red brick, white trim, rows of windows, entrance with canopy
-    brick = _brick_mat("school_brick", "#c4523f", "#b14634", "#efe2da", scale=1.4)
+    if lk.get("stable_background"):
+        brick = mat("school_masonry_smooth", "#b85449", 0.88)
+    else:
+        brick = _brick_mat("school_brick", "#c4523f", "#b14634", "#efe2da", scale=1.4)
     trim = mat("trim", "#ffffff", 0.5)
     glass = emit_mat("school_glass", "#bfe3ff", 1.1)
     frame = mat("frame", "#f4f4f4", 0.5)

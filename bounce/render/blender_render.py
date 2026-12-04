@@ -54,6 +54,9 @@ frames = data["frames"]
 JOINT_ORDER = data.get("joint_order", {})
 SET_NAME = data.get("set", "baseplate")
 LOOK = bsets.look_for(SET_NAME, opt("--look", None) or data.get("look"))
+stable_background = data.get("stable_background", False)
+if stable_background:
+    LOOK.update(haze=None, stable_background=True, bloom=min(0.24, LOOK.get("bloom", 0)))
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
@@ -69,7 +72,7 @@ ee = scene.eevee
 ee.taa_render_samples = SAMPLES
 final = QUALITY == "final"
 for attr, val in (("use_shadows", True), ("use_raytracing", final), ("shadow_ray_count", 3 if final else 1),
-                  ("shadow_step_count", 12 if final else 6), ("use_fast_gi", True),
+                  ("shadow_step_count", 12 if final else 6), ("use_fast_gi", not stable_background),
                   ("fast_gi_distance", 6.0), ("shadow_resolution_scale", 1.0 if final else 0.5),
                   ("bokeh_max_size", 60.0), ("gi_diffuse_bounces", 2)):
     try:
@@ -109,7 +112,13 @@ cam.rotation_mode = "QUATERNION"
 
 # ------------------------------------------------------------------ set
 SET = bsets.build(SET_NAME, scene, LOOK)
+if stable_background:
+    for light in bpy.data.lights:
+        if hasattr(light, "use_shadow_jitter"):
+            light.use_shadow_jitter = False
 for p in data.get("props", []):
+    if stable_background and p.get("kind") == "sign":
+        p["static_panel"] = True
     bsets.prop(p, data["fps"])
 bsets.finish(LOOK)
 
@@ -549,6 +558,12 @@ for i, fr in enumerate(frames):
             dof_log.append((f, round(h, 1), round(px, 1), round(N, 2)))
     for name, st in fr["actors"].items():
         rig = rigs[name]
+        if "arm_bulk" in st:
+            for part in ("Left Arm", "Right Arm"):
+                arm = rig["parts"].get(part)
+                if arm is not None:
+                    arm.scale = (st["arm_bulk"], st["arm_bulk"], 1.0)
+                    arm.keyframe_insert("scale", frame=f)
         r = rig["root"]
         r.location = st["loc"]
         r.rotation_euler = (0, 0, st["yaw"])
@@ -599,12 +614,16 @@ def _apply_frame(scn, *_):
             node, orig = face_nodes[name]
             node.image = (face_image(fn) if fn else None) or orig   # None = the avatar's own face
     bsets.update_effects(scn.frame_current, data, fr)
-    bsets.update_cutaways(fr["cam"]["pos"], fr["cam"].get("target"))
+    if cutaway_hides is None:
+        bsets.update_cutaways(fr["cam"]["pos"], fr["cam"].get("target"))
+    else:
+        bsets.apply_cutaway_hides(fr.get("cut", 0), cutaway_hides)
     bsets.apply_shot_hides(fr.get("cut", 0), (scn.frame_current - 1) / data["fps"])   # per shot, never mid-shot
 
 
 bsets.build_effects(data)
 bsets.precompute_shot_hides(frames, data["fps"])
+cutaway_hides = bsets.precompute_cutaway_hides(frames) if stable_background else None
 HOLE_Z = {}                         # (actor, frame) -> floor height under that actor's hole
 for _fi, _fr in enumerate(frames):
     for _n in HOLES:

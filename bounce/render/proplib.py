@@ -10,6 +10,7 @@ import bmesh
 import bpy
 
 import sets as S
+from tomorrow_props import BUILDERS as TOMORROW_BUILDERS
 
 _MATS = {}
 
@@ -613,6 +614,8 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
 
+
+BUILDERS.update(TOMORROW_BUILDERS)
 
 def build(name, parent=None):
     k = Kit("prop_" + name)
